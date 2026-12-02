@@ -1,0 +1,187 @@
+{
+  "day": 12,
+  "judul": "Surat Liga",
+  "ringkas": "Surat liga dibuka: Bintang Sebelah melaporkan Yonoha main pakai pemain tak terdaftar. Yonoha terancam dicoret kecuali bayar Rp 20 juta (pendaftaran + denda) dalam 3 hari; kas cuma Rp 14,75 juta, kurang Rp 5,25 juta. Voting C: Rudi kembali sebagai cadangan. Voting kapten: Jay kapten resmi, Siso wakil. Voting baru: cara cari Rp 5,25 juta. Cliffhanger: Rudi bilang Darman belum selesai.",
+  "jawab_sebelumnya": "Isi surat liga: laporan Bintang Sebelah + ancaman dicoret. Voting Rudi: C (cadangan). Voting kapten DAY 9: A Jay.",
+  "pemain_lolos": [],
+  "beat": [
+    {
+      "jenis": "cold_open",
+      "lokasi": "kantor",
+      "narasi": "Surat liga dibuka. Yonoha... terancam dicoret!",
+      "dialog": [
+        {
+          "oleh": "waskito",
+          "teks": "Jack! Kita bisa dicoret dari liga!"
+        }
+      ],
+      "surat": {
+        "judul": "SURAT PERINGATAN",
+        "stempel": "3 HARI",
+        "isi": [
+          "Kepada Manajer",
+          "Yonoha Sarang Tikus FC,",
+          "",
+          "Atas laporan Bintang Sebelah FC,",
+          "klub Anda memainkan pemain",
+          "yang belum terdaftar.",
+          "",
+          "Bayar Rp 20 juta dalam 3 hari,",
+          "atau klub DICORET dari liga."
+        ]
+      }
+    },
+    {
+      "jenis": "info",
+      "warna": "merah",
+      "judul": "SURAT LIGA DAGELAN",
+      "sub": "Divisi 5 · laporan resmi",
+      "isi": [
+        [
+          "Pelapor",
+          "Bintang Sebelah FC"
+        ],
+        [
+          "Tuduhan",
+          "Pemain belum terdaftar"
+        ],
+        [
+          "Wajib bayar",
+          "Rp 20 juta"
+        ],
+        [
+          "Batas waktu",
+          "3 hari"
+        ]
+      ],
+      "narasi": "Bintang Sebelah melapor ke liga. Kita main pakai pemain yang belum terdaftar resmi."
+    },
+    {
+      "jenis": "info",
+      "warna": "ungu",
+      "judul": "KAS YONOHA",
+      "sub": "Pendaftaran + denda",
+      "isi": [
+        [
+          "Kas sekarang",
+          "Rp 14,75 juta"
+        ],
+        [
+          "Harus bayar",
+          "Rp 20 juta"
+        ],
+        [
+          "KURANG",
+          "Rp 5,25 juta"
+        ]
+      ],
+      "narasi": "Uang sponsor kerupuk pun belum cukup. Kita masih kurang lima koma dua lima juta!"
+    },
+    {
+      "jenis": "ngobrol",
+      "lokasi": "ruang_ganti",
+      "narasi": "Soal Rudi... kalian pilih C.",
+      "dialog": [
+        {
+          "oleh": "rudi",
+          "teks": "Cadangan pun nggak apa-apa. Aku mulai dari bawah."
+        },
+        {
+          "oleh": "jack",
+          "teks": "Selamat pulang, Rudi. Tapi ban kapten bukan buatmu."
+        }
+      ]
+    },
+    {
+      "jenis": "komentar",
+      "users": [
+        "marydillh2006_",
+        "elmermuhandis_"
+      ],
+      "narasi": "Ban kapten sudah kalian pilih dari kemarin. Kaptennya... JAY!"
+    },
+    {
+      "jenis": "info",
+      "warna": "hijau",
+      "judul": "KAPTEN RESMI",
+      "sub": "Pilihan penonton",
+      "isi": [
+        [
+          "Kapten",
+          "Jay (CF)"
+        ],
+        [
+          "Wakil kapten",
+          "Siso (RB)"
+        ],
+        [
+          "Pulang kampung",
+          "Rudi (cadangan)"
+        ],
+        [
+          "Skuad",
+          "26/30"
+        ]
+      ],
+      "narasi": "Jay pakai ban kapten. Siso jadi wakil. Rudi mulai dari bangku cadangan."
+    },
+    {
+      "jenis": "voting",
+      "pertanyaan": "Cari Rp 5,25 juta dalam 3 hari?",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Jualan kerupuk bareng Ultras"
+        },
+        {
+          "huruf": "B",
+          "teks": "Minta juragan tambah sponsor"
+        },
+        {
+          "huruf": "C",
+          "teks": "Ikut turnamen tarkam berhadiah"
+        }
+      ],
+      "narasi": "Tiga hari. Lima koma dua lima juta. Kalian yang pilih caranya!"
+    },
+    {
+      "jenis": "bersambung",
+      "teaser": "Tengah malam, Rudi berbisik: Darman belum selesai...",
+      "narasi": "Tengah malam, Rudi menarik tanganku. Jack... Darman nggak cuma lapor ke liga."
+    }
+  ],
+  "voting_baru": {
+    "pertanyaan": "Cari Rp 5,25 juta dalam 3 hari?",
+    "opsi": [
+      {
+        "huruf": "A",
+        "teks": "Jualan kerupuk bareng Ultras"
+      },
+      {
+        "huruf": "B",
+        "teks": "Minta juragan tambah sponsor"
+      },
+      {
+        "huruf": "C",
+        "teks": "Ikut turnamen tarkam berhadiah"
+      }
+    ]
+  },
+  "benang_terbuka": [
+    "Surat Liga Dagelan Divisi 5: Bintang Sebelah melaporkan Yonoha main pakai pemain belum terdaftar. Wajib bayar Rp 20 juta (pendaftaran + denda) dalam 3 hari (batas DAY 15), kalau tidak Yonoha DICORET.",
+    "Kas Rp 14,75 juta, kurang Rp 5,25 juta. Voting cara cari dana: A jualan kerupuk bareng Ultras / B minta juragan Kerupuk Makar Jaya tambah sponsor / C ikut turnamen tarkam berhadiah.",
+    "Rudi kembali ke Yonoha sebagai CADANGAN (voting C). Kapten resmi Jay, wakil Siso.",
+    "Cliffhanger: Rudi bilang Darman nggak cuma lapor ke liga; rencana Darman berikutnya belum diungkap."
+  ],
+  "rencana_dekat": [
+    "DAY 13: ungkap rencana lain Darman (bocoran Rudi) + jalankan hasil voting cari dana; hitung mundur 2 hari.",
+    "DAY 15 batas bayar: Yonoha resmi terdaftar, lalu jadwal laga resmi pertama Liga Dagelan Divisi 5."
+  ],
+  "riwayat": "Surat liga: Bintang Sebelah lapor Yonoha pakai pemain tak terdaftar, wajib bayar Rp 20 jt dalam 3 hari (kurang Rp 5,25 jt). Rudi kembali sebagai cadangan (voting C). Jay kapten resmi, Siso wakil. Voting cara cari dana. Rudi: Darman belum selesai.",
+  "caption": "Surat dari liga akhirnya dibuka… dan Yonoha terancam DICORET 😱\nCari Rp 5,25 juta dalam 3 hari? Komen A, B, atau C 👇\n\nA — Jualan kerupuk bareng Ultras\nB — Minta juragan tambah sponsor\nC — Ikut turnamen tarkam berhadiah\n\nBintang Sebelah FC melapor ke liga: kita main pakai pemain yang belum terdaftar. Wajib bayar Rp 20 juta, kas cuma Rp 14,75 juta. Kalian pilih C: Rudi pulang, tapi mulai dari cadangan. Ban kapten resmi buat JAY 🟢 Lalu tengah malam Rudi berbisik… Darman belum selesai.\n\n#ManajerDariNol #SepakBola #CeritaFiksi",
+  "hook_teks": [
+    "YONOHA TERANCAM DICORET!",
+    "GARA-GARA SATU SURAT."
+  ],
+  "model": "manual (Claude)"
+}

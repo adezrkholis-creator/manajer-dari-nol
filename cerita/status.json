@@ -1,5 +1,5 @@
 {
-  "day_terakhir": 11,
+  "day_terakhir": 12,
   "babak": 1,
   "divisi": "Divisi 5",
   "kas": 14750000,
@@ -178,6 +178,14 @@
       "posisi": "CF",
       "status": "cadangan",
       "nomor": "15"
+    },
+    {
+      "nama": "Rudi",
+      "user": "",
+      "posisi": "CMF",
+      "status": "cadangan",
+      "nomor": "",
+      "catatan": "tokoh fiktif, mantan kapten Yonoha, kembali lewat voting C DAY 11"
     }
   ],
   "slot_kosong": [],
@@ -200,30 +208,29 @@
   },
   "seragam_tandang": null,
   "benang_terbuka": [
-    "Yonoha MENANG 3-2 vs Bintang Sebelah (gol tikus 31', Amir 58', Jay 90+2'). Sponsor kerupuk aman, kas +Rp 10 juta.",
-    "Rudi (mantan kapten Yonoha, sekarang di Bintang Sebelah) membocorkan kelemahan kiper lawan dan minta kembali: voting A terima jadi kapten / B tolak / C terima sebagai cadangan.",
-    "Coach Darman: 'Ini belum selesai, Jack.'",
-    "Surat dari liga datang malam itu: isinya belum diungkap.",
-    "Kapten sementara Siso; voting kapten (Jay/Adel/Ando) belum diumumkan."
+    "Surat Liga Dagelan Divisi 5: Bintang Sebelah melaporkan Yonoha main pakai pemain belum terdaftar. Wajib bayar Rp 20 juta (pendaftaran + denda) dalam 3 hari (batas DAY 15), kalau tidak Yonoha DICORET.",
+    "Kas Rp 14,75 juta, kurang Rp 5,25 juta. Voting cara cari dana: A jualan kerupuk bareng Ultras / B minta juragan Kerupuk Makar Jaya tambah sponsor / C ikut turnamen tarkam berhadiah.",
+    "Rudi kembali ke Yonoha sebagai CADANGAN (voting C). Kapten resmi Jay, wakil Siso.",
+    "Cliffhanger: Rudi bilang Darman nggak cuma lapor ke liga; rencana Darman berikutnya belum diungkap."
   ],
   "rencana_dekat": [
-    "DAY 12: isi surat liga (mis. jadwal laga resmi pertama Liga Dagelan Divisi 5 / syarat pendaftaran) + hasil voting Rudi.",
-    "Umumkan kapten tetap."
+    "DAY 13: ungkap rencana lain Darman (bocoran Rudi) + jalankan hasil voting cari dana; hitung mundur 2 hari.",
+    "DAY 15 batas bayar: Yonoha resmi terdaftar, lalu jadwal laga resmi pertama Liga Dagelan Divisi 5."
   ],
   "voting_berjalan": {
-    "pertanyaan": "Rudi mau balik ke Yonoha?",
+    "pertanyaan": "Cari Rp 5,25 juta dalam 3 hari?",
     "opsi": [
       {
         "huruf": "A",
-        "teks": "Terima, jadi kapten"
+        "teks": "Jualan kerupuk bareng Ultras"
       },
       {
         "huruf": "B",
-        "teks": "Tolak, dia pernah pergi"
+        "teks": "Minta juragan tambah sponsor"
       },
       {
         "huruf": "C",
-        "teks": "Terima, tapi cadangan"
+        "teks": "Ikut turnamen tarkam berhadiah"
       }
     ]
   },
@@ -238,7 +245,8 @@
     "DAY 8: DAY 8: Jersey Hijau Tani (nomor putih) menang voting; Revan, Amir, Gung + 5 pendaftar baru jadi pemain, skuad 25/30; voting starter sayap kiri.",
     "DAY 9: DAY 9: Sponsor Kerupuk Makar Jaya Rp 10 juta dengan syarat menang lawan Bintang Sebelah; latihan penalti; voting kapten; telepon tengah malam dari Coach Darman.",
     "DAY 10: Babak 1 uji coba vs Bintang Sebelah: starting XI (kapten sementara Siso), 0-1 oleh mantan pemain, gol tikus 1-1, 1-2 menjelang turun minum; mantan pemain Yonoha mengetuk ruang ganti.",
-    "DAY 11: DAY 11: Babak 2 uji coba: Rudi (mantan kapten) bocorkan tiang dekat, Amir masuk (voting B) cetak 2-2, Jay 3-2 menit 90+2 dari umpan Dapeng. Yonoha MENANG, sponsor aman. Rudi minta balik; surat liga datang."
+    "DAY 11: DAY 11: Babak 2 uji coba: Rudi (mantan kapten) bocorkan tiang dekat, Amir masuk (voting B) cetak 2-2, Jay 3-2 menit 90+2 dari umpan Dapeng. Yonoha MENANG, sponsor aman. Rudi minta balik; surat liga datang.",
+    "DAY 12: Surat liga: Bintang Sebelah lapor Yonoha pakai pemain tak terdaftar, wajib bayar Rp 20 jt dalam 3 hari (kurang Rp 5,25 jt). Rudi kembali sebagai cadangan (voting C). Jay kapten resmi, Siso wakil. Voting cara cari dana. Rudi: Darman belum selesai."
   ],
   "sponsor": {
     "nama": "Kerupuk Makar Jaya",
@@ -247,11 +255,12 @@
       "logo kerupuk di dada",
       "menang lawan Bintang Sebelah (kalau kalah dana ditarik)"
     ],
-    "status": "menunggu hasil uji coba"
+    "status": "aman (menang 3-2 vs Bintang Sebelah)"
   },
   "kapten": {
-    "nama": "Siso",
-    "user": "bagasandikaprasetyo",
-    "status": "sementara sampai voting kapten (A Jay/B Adel/C Ando) selesai"
+    "nama": "Jay",
+    "user": "elmermuhandis_",
+    "status": "resmi (voting kapten DAY 9: A Jay)",
+    "wakil": "Siso"
   }
 }

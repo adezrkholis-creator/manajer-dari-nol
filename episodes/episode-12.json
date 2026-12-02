@@ -1,0 +1,544 @@
+{
+  "seri": "Manajer dari Nol",
+  "episode": 12,
+  "judul": "DAY 12 — Surat Liga",
+  "subjudul": "DAY 12 · SURAT LIGA",
+  "fps": 30,
+  "ukuran": [
+    1080,
+    1920
+  ],
+  "suara": {
+    "jack": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+10%",
+      "pitch": "-3Hz",
+      "label": "JACK"
+    },
+    "waskito": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+0%",
+      "pitch": "-24Hz",
+      "label": "WASKITO (KETUA)"
+    },
+    "darman": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+6%",
+      "pitch": "-14Hz",
+      "label": "COACH DARMAN (BINTANG SEBELAH)"
+    },
+    "rudi": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+4%",
+      "pitch": "-8Hz",
+      "label": "RUDI (MANTAN KAPTEN YONOHA)"
+    }
+  },
+  "otomatis": true,
+  "sumber_rencana": "cerita/rencana/day-12.json",
+  "hookCepat": true,
+  "tanpaJudul": true,
+  "hookTeks": [
+    "YONOHA TERANCAM DICORET!",
+    "GARA-GARA SATU SURAT."
+  ],
+  "skuadAwal": 26,
+  "skuadMaks": 30,
+  "musikHangat": "semua",
+  "ketukan": [],
+  "seragam": {
+    "nama": "Hijau Tani",
+    "utama": "#15803d",
+    "aksen": "#111827",
+    "celana": "#15803d",
+    "pola": "selempang",
+    "nomor": "#ffffff",
+    "pemenang_voting": "C 4 suara, B 2, A 0 (DAY 6-7)",
+    "usul": "nomor putih dari @elmermuhandis_"
+  },
+  "pemain_data": {
+    "rizky": {
+      "skin": "#c58b5c",
+      "shirt": "#dc2626",
+      "stripe": "#f8fafc",
+      "pants": "#111827",
+      "hair": "#1b1b1b",
+      "shoes": "#f3f4f6"
+    },
+    "miftakh": {
+      "skin": "#b97a4f",
+      "shirt": "#2563eb",
+      "stripe": "#1e3a8a",
+      "pants": "#1f2937",
+      "hair": "#1b1b1b",
+      "shoes": "#111",
+      "skala": 1.07
+    },
+    "dapeng": {
+      "skin": "#e0ac80",
+      "shirt": "#16a34a",
+      "stripe": "#fde047",
+      "pants": "#1f2937",
+      "hair": "#3b2a20",
+      "shoes": "#f97316"
+    },
+    "jay": {
+      "skin": "#c58b5c",
+      "shirt": "#f8fafc",
+      "stripe": "#ea580c",
+      "pants": "#111827",
+      "hair": "#1b1b1b",
+      "shoes": "#ea580c"
+    },
+    "ando": {
+      "skin": "#b97a4f",
+      "shirt": "#f59e0b",
+      "stripe": "#111827",
+      "pants": "#111827",
+      "hair": "#1b1b1b",
+      "gloves": "#f8fafc",
+      "shoes": "#111",
+      "kiper": true,
+      "skala": 1.06
+    },
+    "radhika": {
+      "skin": "#e0ac80",
+      "shirt": "#7c3aed",
+      "stripe": "#c4b5fd",
+      "pants": "#1f2937",
+      "hair": "#2b1d14",
+      "gloves": "#22c55e",
+      "shoes": "#f3f4f6",
+      "kiper": true
+    },
+    "bagus": {
+      "skin": "#d9a273",
+      "shirt": "#facc15",
+      "stripe": "#1f2937",
+      "pants": "#1f2937",
+      "hair": "#3b2a20",
+      "shoes": "#111",
+      "belly": 0.25
+    },
+    "p_marydillh2006_": {
+      "skin": "#e0ac80"
+    },
+    "p_ikzz_nyalse": {
+      "skin": "#b97a4f",
+      "shirt": "#4f46e5",
+      "stripe": "#fde047",
+      "pants": "#1e3a8a",
+      "hair": "#2b1d14",
+      "shoes": "#2563eb",
+      "cap": "#111827"
+    },
+    "p_ax_last_line": {
+      "skin": "#b97a4f",
+      "shirt": "#2563eb",
+      "stripe": "#111827",
+      "pants": "#374151",
+      "hair": "#3b2a20",
+      "shoes": "#111",
+      "cap": "#111827"
+    },
+    "p_iiamelzy": {
+      "skin": "#c58b5c",
+      "shirt": "#0891b2",
+      "stripe": "#111827",
+      "pants": "#1e3a8a",
+      "hair": "#1b1b1b",
+      "shoes": "#111"
+    },
+    "p_bagasandikaprasetyo": {
+      "skin": "#c58b5c",
+      "stripe": "#f8fafc",
+      "hair": "#1b1b1b",
+      "shoes": "#111",
+      "cap": "#111827"
+    },
+    "p_nadzar_30": {
+      "skin": "#c58b5c",
+      "shirt": "#2563eb",
+      "stripe": "#fde047",
+      "pants": "#374151",
+      "hair": "#1b1b1b",
+      "shoes": "#111",
+      "cap": "#dc2626"
+    },
+    "p_recallllllllllllll": {
+      "skin": "#e0ac80",
+      "pants": "#111827"
+    },
+    "p_sotopenyet22": {
+      "skin": "#b97a4f",
+      "stripe": "#f8fafc"
+    },
+    "p_1dongg_06_": {
+      "skin": "#d9a273",
+      "shirt": "#0891b2",
+      "stripe": "#111827",
+      "pants": "#1e3a8a",
+      "hair": "#3b2a20",
+      "shoes": "#f3f4f6"
+    },
+    "p_andi_muh_tegar": {
+      "skin": "#f1c7a0",
+      "shirt": "#16a34a",
+      "stripe": "#111827",
+      "pants": "#1f2937",
+      "hair": "#1b1b1b",
+      "shoes": "#f3f4f6"
+    },
+    "p_m_r_r21_": {
+      "skin": "#e0ac80",
+      "shirt": "#0891b2",
+      "stripe": "#f8fafc",
+      "pants": "#374151",
+      "hair": "#1b1b1b",
+      "shoes": "#f3f4f6"
+    },
+    "p_amirdaffa27": {
+      "skin": "#f1c7a0",
+      "shirt": "#dc2626",
+      "stripe": "#f8fafc",
+      "shoes": "#111"
+    },
+    "p_onlygung1": {
+      "skin": "#c58b5c",
+      "shirt": "#2563eb",
+      "stripe": "#111827",
+      "pants": "#374151",
+      "hair": "#2b1d14",
+      "shoes": "#2563eb",
+      "gloves": "#f8fafc",
+      "kiper": true
+    },
+    "p_saepudinnnns_": {
+      "skin": "#d9a273",
+      "hair": "#1b1b1b",
+      "shoes": "#111",
+      "gloves": "#f8fafc",
+      "kiper": true
+    },
+    "p_irzzyy_t": {
+      "skin": "#f1c7a0",
+      "shirt": "#dc2626",
+      "stripe": "#f8fafc",
+      "pants": "#111827",
+      "hair": "#3b2a20",
+      "shoes": "#f97316",
+      "cap": "#dc2626"
+    },
+    "p_aryaputa234": {
+      "skin": "#d9a273",
+      "hair": "#1b1b1b",
+      "shoes": "#111"
+    },
+    "p_archive_yann_11": {
+      "skin": "#d9a273",
+      "shirt": "#2563eb",
+      "stripe": "#fde047",
+      "pants": "#1f2937",
+      "hair": "#3b2a20",
+      "shoes": "#f97316",
+      "cap": "#111827"
+    },
+    "p_sabil_8808": {
+      "skin": "#d9a273",
+      "shirt": "#4f46e5",
+      "stripe": "#111827",
+      "pants": "#1e3a8a",
+      "hair": "#3b2a20",
+      "shoes": "#f3f4f6",
+      "cap": "#111827"
+    },
+    "p_": {
+      "skin": "#c58b5c",
+      "shirt": "#16a34a",
+      "stripe": "#f8fafc",
+      "pants": "#374151",
+      "hair": "#3b2a20",
+      "shoes": "#f97316",
+      "cap": "#111827"
+    }
+  },
+  "adegan": [
+    {
+      "id": "b1",
+      "suasana": "pagi",
+      "min": 3.6,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Surat liga dibuka. Yonoha... terancam dicoret!"
+        },
+        {
+          "oleh": "waskito",
+          "teks": "Jack! Kita bisa dicoret dari liga!"
+        }
+      ],
+      "panggung": "umum",
+      "dramatis": true,
+      "lokasi3d": "kantor",
+      "tokoh": [
+        "jack",
+        "waskito"
+      ],
+      "lead": 0.1,
+      "sfx": [
+        [
+          0,
+          "peluit"
+        ]
+      ],
+      "surat": {
+        "cepat": true,
+        "judul": "SURAT PERINGATAN",
+        "stempel": "3 HARI",
+        "isi": [
+          "Kepada Manajer",
+          "Yonoha Sarang Tikus FC,",
+          "",
+          "Atas laporan Bintang Sebelah FC,",
+          "klub Anda memainkan pemain",
+          "yang belum terdaftar.",
+          "",
+          "Bayar Rp 20 juta dalam 3 hari,",
+          "atau klub DICORET dari liga."
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "suasana": "pagi",
+      "min": 4.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Bintang Sebelah melapor ke liga. Kita main pakai pemain yang belum terdaftar resmi."
+        }
+      ],
+      "panggung": "umum",
+      "lokasi3d": "lapangan",
+      "kartu": {
+        "jenis": "peringatan",
+        "tunda": 0.3,
+        "judul": "SURAT LIGA DAGELAN",
+        "sub": "Divisi 5 · laporan resmi",
+        "isi": [
+          [
+            "Pelapor",
+            "Bintang Sebelah FC"
+          ],
+          [
+            "Tuduhan",
+            "Pemain belum terdaftar"
+          ],
+          [
+            "Wajib bayar",
+            "Rp 20 juta"
+          ],
+          [
+            "Batas waktu",
+            "3 hari"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "suasana": "pagi",
+      "min": 4.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Uang sponsor kerupuk pun belum cukup. Kita masih kurang lima koma dua lima juta!"
+        }
+      ],
+      "panggung": "umum",
+      "lokasi3d": "lapangan",
+      "kartu": {
+        "jenis": "target",
+        "tunda": 0.3,
+        "judul": "KAS YONOHA",
+        "sub": "Pendaftaran + denda",
+        "isi": [
+          [
+            "Kas sekarang",
+            "Rp 14,75 juta"
+          ],
+          [
+            "Harus bayar",
+            "Rp 20 juta"
+          ],
+          [
+            "KURANG",
+            "Rp 5,25 juta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "suasana": "dalam",
+      "min": 4.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Soal Rudi... kalian pilih C."
+        },
+        {
+          "oleh": "rudi",
+          "teks": "Cadangan pun nggak apa-apa. Aku mulai dari bawah."
+        },
+        {
+          "oleh": "jack",
+          "teks": "Selamat pulang, Rudi. Tapi ban kapten bukan buatmu."
+        }
+      ],
+      "panggung": "umum",
+      "lokasi3d": "ruang_ganti",
+      "tokoh": [
+        "jack",
+        "rudi"
+      ],
+      "lokasi": "RUANG GANTI"
+    },
+    {
+      "id": "b5",
+      "suasana": "pagi",
+      "min": 4.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Ban kapten sudah kalian pilih dari kemarin. Kaptennya... JAY!"
+        }
+      ],
+      "panggung": "komen",
+      "komen": [
+        {
+          "user": "marydillh2006_",
+          "waktu": "baru",
+          "teks": "A, kapan lagi dipimpin sama bang jay",
+          "warna": "#16a34a"
+        },
+        {
+          "user": "elmermuhandis_",
+          "waktu": "baru",
+          "teks": "A",
+          "warna": "#16a34a"
+        }
+      ],
+      "sfx": [
+        [
+          0.6,
+          "ding"
+        ],
+        [
+          1.05,
+          "ding"
+        ]
+      ]
+    },
+    {
+      "id": "b6",
+      "suasana": "pagi",
+      "min": 4.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Jay pakai ban kapten. Siso jadi wakil. Rudi mulai dari bangku cadangan."
+        }
+      ],
+      "panggung": "umum",
+      "lokasi3d": "lapangan",
+      "kartu": {
+        "jenis": "sukses",
+        "tunda": 0.3,
+        "judul": "KAPTEN RESMI",
+        "sub": "Pilihan penonton",
+        "isi": [
+          [
+            "Kapten",
+            "Jay (CF)"
+          ],
+          [
+            "Wakil kapten",
+            "Siso (RB)"
+          ],
+          [
+            "Pulang kampung",
+            "Rudi (cadangan)"
+          ],
+          [
+            "Skuad",
+            "26/30"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b7",
+      "suasana": "pagi",
+      "min": 5.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Tiga hari. Lima koma dua lima juta. Kalian yang pilih caranya!"
+        }
+      ],
+      "panggung": "umum",
+      "lokasi3d": "lapangan",
+      "voting": {
+        "pertanyaan": "Cari Rp 5,25 juta dalam 3 hari?",
+        "opsi": [
+          {
+            "huruf": "A",
+            "teks": "Jualan kerupuk bareng Ultras"
+          },
+          {
+            "huruf": "B",
+            "teks": "Minta juragan tambah sponsor"
+          },
+          {
+            "huruf": "C",
+            "teks": "Ikut turnamen tarkam berhadiah"
+          }
+        ]
+      },
+      "sfx": [
+        [
+          0.3,
+          "ding"
+        ]
+      ]
+    },
+    {
+      "id": "penutup",
+      "suasana": "pagi",
+      "min": 4.5,
+      "baris": [
+        {
+          "oleh": "jack",
+          "teks": "Tengah malam, Rudi menarik tanganku. Jack... Darman nggak cuma lapor ke liga."
+        }
+      ],
+      "teaser": "Tengah malam, Rudi berbisik: Darman belum selesai..."
+    }
+  ],
+  "akhir": {
+    "judul": "GABUNG ULTRAS!",
+    "posisi": [
+      "KOMEN \"ULTRAS\""
+    ],
+    "tombol": "KOMEN: A, B atau C",
+    "baris2": "Follow @ai_bareng_el biar nggak ketinggalan",
+    "status": "Skuad 26/30"
+  },
+  "caption": "Surat dari liga akhirnya dibuka… dan Yonoha terancam DICORET 😱\nCari Rp 5,25 juta dalam 3 hari? Komen A, B, atau C 👇\n\nA — Jualan kerupuk bareng Ultras\nB — Minta juragan tambah sponsor\nC — Ikut turnamen tarkam berhadiah\n\nBintang Sebelah FC melapor ke liga: kita main pakai pemain yang belum terdaftar. Wajib bayar Rp 20 juta, kas cuma Rp 14,75 juta. Kalian pilih C: Rudi pulang, tapi mulai dari cadangan. Ban kapten resmi buat JAY 🟢 Lalu tengah malam Rudi berbisik… Darman belum selesai.\n\n#ManajerDariNol #SepakBola #CeritaFiksi",
+  "ticker": {
+    "teks": "SKUAD 26/30  •  MASIH BUKA CADANGAN: KOMEN \"DAFTAR – NAMA – POSISI\"  •  GABUNG ULTRAS YONOHA: KOMEN \"ULTRAS\"  •  ",
+    "dari": "b2",
+    "sampai": "b7"
+  }
+}

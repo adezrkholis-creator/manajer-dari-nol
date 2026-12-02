@@ -1047,26 +1047,28 @@ function paper(x, y, w, h, rot, lined) {
   g2.fillStyle = '#f7f0dd'; g2.fillRect(x, y, w, h); g2.shadowColor = 'transparent';
   if (lined) { g2.fillStyle = 'rgba(59,130,246,.18)'; for (let ly = y + S(150); ly < y + h - S(20); ly += S(56)) g2.fillRect(x + S(20), ly, w - S(40), S(2)); g2.fillStyle = 'rgba(220,38,38,.35)'; g2.fillRect(x + S(110), y, S(3), h); }
 }
-function letter(u) {
+function letter(u, cfg) {
+  cfg = cfg || {};
+  if (cfg.cepat) u += 3; // surat sudah terbuka penuh sejak frame 0 (cold open)
   const s = ease((u - 0.25) / 0.6); if (s <= 0) return;
   g2.fillStyle = 'rgba(0,0,0,' + (0.45 * s) + ')'; g2.fillRect(0, 0, W, H);
   const off = (1 - s) * S(700);
-  const x = S(110), y = S(280) + off, w = S(860), h = S(900);
+  const x = S(110), y = S(cfg.isi ? 420 : 280) + off, w = S(860), h = S(900);
   paper(x, y, w, h, -0.025, false);
   g2.textAlign = 'center'; g2.fillStyle = '#1f2937'; g2.font = '900 ' + S(34) + 'px ' + FONT; g2.fillText('LIGA DAGELAN BUBUR AYAM PAK DARTO', x + w / 2, y + S(90));
   g2.font = '600 ' + S(26) + 'px ' + FONT; g2.fillStyle = '#6b7280'; g2.fillText('Divisi 5 · Sekretariat: warung bubur Pak Darto', x + w / 2, y + S(132));
   g2.fillStyle = '#1f2937'; g2.fillRect(x + S(60), y + S(160), w - S(120), S(4));
-  g2.font = '900 ' + S(46) + 'px ' + FONT; g2.fillText('SURAT PERINGATAN', x + w / 2, y + S(240));
+  g2.font = '900 ' + S(46) + 'px ' + FONT; g2.fillText(cfg.judul || 'SURAT PERINGATAN', x + w / 2, y + S(240));
   g2.textAlign = 'left'; g2.font = '500 ' + S(34) + 'px ' + FONT; g2.fillStyle = '#111827';
-  const body = ['Kepada Manajer', 'Yonoha Sarang Tikus FC,', '', 'Klub Anda tercatat memiliki', '0 (nol) pemain.', '', 'Daftarkan minimal 11 pemain', 'dalam 14 hari, atau klub', 'dicoret dari liga.'];
+  const body = cfg.isi || ['Kepada Manajer', 'Yonoha Sarang Tikus FC,', '', 'Klub Anda tercatat memiliki', '0 (nol) pemain.', '', 'Daftarkan minimal 11 pemain', 'dalam 14 hari, atau klub', 'dicoret dari liga.'];
   body.forEach(function (l, i) { g2.globalAlpha = clamp((u - 0.8 - i * 0.12) / 0.3); g2.fillText(l, x + S(70), y + S(320) + i * S(50)); });
   g2.globalAlpha = 1;
-  g2.font = 'italic 600 ' + S(30) + 'px ' + HAND; g2.fillText('Pak Darto, Ketua Liga', x + S(420), y + S(840));
+  g2.font = 'italic 600 ' + S(30) + 'px ' + HAND; g2.fillText('Pak Darto, Ketua Liga', x + S(cfg.isi ? 70 : 420), y + S(840));
   const st = pop(u - 2.4, 0.3);
   if (st > 0) {
-    g2.save(); g2.translate(x + S(600), y + S(700)); g2.rotate(-0.22); g2.scale(1 + (1 - Math.min(1, st)) * 1.5, 1 + (1 - Math.min(1, st)) * 1.5);
+    g2.save(); g2.translate(x + S(cfg.isi ? 620 : 600), y + S(cfg.isi ? 790 : 700)); g2.rotate(-0.22); g2.scale(1 + (1 - Math.min(1, st)) * 1.5, 1 + (1 - Math.min(1, st)) * 1.5);
     g2.globalAlpha = Math.min(1, st) * 0.85; g2.strokeStyle = '#dc2626'; g2.lineWidth = S(9); rr(-S(170), -S(70), S(340), S(140), S(14)); g2.stroke();
-    g2.fillStyle = '#dc2626'; g2.font = '900 ' + S(76) + 'px ' + FONT; g2.textAlign = 'center'; g2.fillText('14 HARI', 0, S(26));
+    g2.fillStyle = '#dc2626'; g2.font = '900 ' + S(76) + 'px ' + FONT; g2.textAlign = 'center'; g2.fillText(cfg.stempel || '14 HARI', 0, S(26));
     g2.restore(); g2.globalAlpha = 1;
   }
   g2.restore();
@@ -1556,7 +1558,7 @@ window.renderAt = function (t, quality) {
   if (def.voting) votingKartu(def.voting, u);
   if (def.ultras) ultrasKartu(def.ultras, u);
   if (def.lolosList) lolosKartu(def.lolosList, u);
-  if (sc.id === 'surat') letter(u);
+  if (sc.id === 'surat' || def.surat) letter(u, def.surat);
   if (def.pilihan) notebook(def.pilihan, u, t);
   if (def.poster) posterLowongan(def.poster, u);
   if (sc.id === 'cta') cta(EP.ajakan, u);

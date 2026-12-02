@@ -166,6 +166,7 @@ for (const b of R.beat) {
   } else {
     Object.assign(a, { panggung: 'umum', lokasi3d: 'lapangan' }); // jenis lain (pertandingan/klasemen) belum ada bloknya
   }
+  if (b.surat) a.surat = { cepat: b.jenis === 'cold_open', ...b.surat }; // surat liga di layar
   adegan.push(a);
 }
 

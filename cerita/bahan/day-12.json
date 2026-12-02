@@ -1,0 +1,10 @@
+{
+  "dibuat": "2026-12-02",
+  "day": 12,
+  "hasil_voting": { "pertanyaan": "Rudi mau balik ke Yonoha?", "pemenang": "C", "catatan": "dari komentar IG DAY 11, dikonfirmasi owner (Sheet belum memuat komentar DAY 11)" },
+  "hasil_voting_kapten": { "pertanyaan": "Siapa kapten Yonoha?", "suara": { "A": 2, "B": 0, "C": 0 }, "total": 2, "pemenang": "A (Jay)" },
+  "komentar": [
+    { "username": "marydillh2006_", "teks": "A, kapan lagi dipimpin sama bang jay", "episode": "9", "likes": 0, "label": "VOTE" },
+    { "username": "elmermuhandis_", "teks": "A", "episode": "9", "likes": 0, "label": "VOTE" }
+  ]
+}
